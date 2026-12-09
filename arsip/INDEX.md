@@ -80,7 +80,6 @@ Diambil dari ujung tiap branch sebelum branch dihapus (9 Des 2026).
 | [referensi-blender-sekolah.mp4](referensi-blender-sekolah.mp4) | ccr-3c97ee4b-r7z0h0 | exports/riset/referensi-blender-sekolah.mp4 | 5 MB |
 | [napoleon-vs-kelinci.mp4](napoleon-vs-kelinci.mp4) | ccr-3c97ee4b-r7z0h0 | exports/napoleon-vs-kelinci.mp4 | 52 MB |
 | [level30-v2.mp4](level30-v2.mp4) | ccr-3c97ee4b-r7z0h0 | exports/level30-v2.mp4 | 45 MB |
-| [Comment ZERO and Ill send you how this 3D train animation was made.Why do trains carry sand One.mp4](Comment%20ZERO%20and%20Ill%20send%20you%20how%20this%203D%20train%20animation%20was%20made.Why%20do%20trains%20carry%20sand%20One.mp4) | claude/beautiful-gauss-e4r51c | Comment ZERO and Ill send you how this 3D train animation was made.Why do trains carry sand One.mp4 | 19 MB |
 | [jan-koum-whatsapp.mp4](jan-koum-whatsapp.mp4) | ccr-3c97ee4b-r7z0h0 | exports/jan-koum-whatsapp.mp4 | 78 MB |
 | [karaoke-tetangga.mp4](karaoke-tetangga.mp4) | ccr-3c97ee4b-r7z0h0 | exports/karaoke-tetangga.mp4 | 16 MB |
 | [genderuwo-konon.mp4](genderuwo-konon.mp4) | ccr-3c97ee4b-r7z0h0 | out/genderuwo-konon.mp4 | 21 MB |
